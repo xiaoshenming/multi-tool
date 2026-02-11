@@ -1,0 +1,30 @@
+{
+  "id": "multi-tool",
+  "name": "多功能工具箱",
+  "version": "2.0.0",
+  "minNoctaliaVersion": "4.1.2",
+  "author": "Noctalia Team",
+  "official": true,
+  "license": "Unlicense",
+  "repository": "https://github.com/noctalia-dev/noctalia-plugins",
+  "description": "多功能工具箱：快捷键速查 + 智能风扇控制",
+  "tags": ["Utility", "System"],
+  "entryPoints": {
+    "main": "Main.qml",
+    "barWidget": "BarWidget.qml",
+    "desktopWidget": "DesktopWidget.qml",
+    "controlCenterWidget": "ControlCenterWidget.qml",
+    "panel": "Panel.qml",
+    "settings": "Settings.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {
+      "iconColor": "primary",
+      "fanRefreshInterval": 3,
+      "activeTool": "hotkeys"
+    }
+  }
+}
